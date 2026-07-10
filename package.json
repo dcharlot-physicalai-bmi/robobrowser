@@ -1,0 +1,31 @@
+{
+  "name": "@physicalai-bmi/robobrowser",
+  "version": "0.1.0",
+  "description": "Browser-native robotics: stream any simulation to real hardware and export LeRobot datasets — on-device, no backend, $0.",
+  "type": "module",
+  "main": "src/index.js",
+  "module": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": "./src/index.js",
+    "./hwbridge": "./src/hwbridge.js",
+    "./feetech": "./src/feetech-bringup.js",
+    "./dataset": "./src/dataset.js"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node test/feetech.test.mjs && node test/dataset.test.mjs"
+  },
+  "keywords": [
+    "robotics", "lerobot", "webserial", "web-bluetooth", "mujoco", "sim-to-real",
+    "physical-ai", "so-101", "feetech", "dynamixel", "dataset", "on-device", "browser"
+  ],
+  "author": "Institute for Physical AI (physicalai-bmi.org)",
+  "license": "Apache-2.0",
+  "repository": { "type": "git", "url": "git+https://github.com/dcharlot-physicalai-bmi/robobrowser.git" },
+  "homepage": "https://physicalai-bmi.org",
+  "bugs": { "url": "https://github.com/dcharlot-physicalai-bmi/robobrowser/issues" },
+  "engines": { "node": ">=18" },
+  "dependencies": {},
+  "sideEffects": false
+}
