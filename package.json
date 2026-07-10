@@ -12,7 +12,7 @@
     "./feetech": "./src/feetech-bringup.js",
     "./dataset": "./src/dataset.js"
   },
-  "files": ["src", "README.md", "LICENSE"],
+  "files": ["src", "README.md", "LICENSE", "NOTICE"],
   "scripts": {
     "test": "node test/feetech.test.mjs && node test/dataset.test.mjs"
   },
