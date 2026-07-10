@@ -1,4 +1,4 @@
-// Type declarations for @physicalai-bmi/robobrowser (hand-written; the implementation is plain JS).
+// Type declarations for @ipai-bmi/robobrowser (hand-written; the implementation is plain JS).
 
 // ── hwbridge ──
 export interface Target {

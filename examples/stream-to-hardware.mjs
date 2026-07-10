@@ -20,7 +20,7 @@ for (const id of ['maestro', 'feetech-scs', 'dynamixel2', 'ssc32']) {
 }
 
 // In a browser:
-//   import { makeBridge } from '@physicalai-bmi/robobrowser';
+//   import { makeBridge } from '@ipai-bmi/robobrowser';
 //   const bridge = makeBridge();
 //   bridge.setTarget('feetech');          // pick any TARGETS[].id
 //   await bridge.connect();               // Web Serial / BLE / WebSocket (needs a user gesture)

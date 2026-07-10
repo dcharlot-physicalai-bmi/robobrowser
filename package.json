@@ -1,5 +1,5 @@
 {
-  "name": "@physicalai-bmi/robobrowser",
+  "name": "@ipai-bmi/robobrowser",
   "version": "0.1.0",
   "description": "Browser-native robotics: stream any simulation to real hardware and export LeRobot datasets — on-device, no backend, $0.",
   "type": "module",

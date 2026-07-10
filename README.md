@@ -10,7 +10,7 @@ Built and used in production by the [Institute for Physical AI](https://physical
 drive it, and stream it to real servos — no drivers, no accounts, no backend.
 
 ```bash
-npm install @physicalai-bmi/robobrowser
+npm install @ipai-bmi/robobrowser
 ```
 
 Three composable, dependency-free pieces (use one or all):
@@ -24,7 +24,7 @@ Three composable, dependency-free pieces (use one or all):
 ## Stream a sim to hardware
 
 ```js
-import { makeBridge } from '@physicalai-bmi/robobrowser';
+import { makeBridge } from '@ipai-bmi/robobrowser';
 
 const bridge = makeBridge();
 bridge.setTarget('arduino');           // or 'feetech', 'maestro', 'ros2', 'lego', …
@@ -40,8 +40,8 @@ documented protocol. See `TARGETS` for the full registry and per-target setup no
 ## Bring up a real SO-101 safely
 
 ```js
-import { makeBridge } from '@physicalai-bmi/robobrowser';
-import { bringUp } from '@physicalai-bmi/robobrowser/feetech';
+import { makeBridge } from '@ipai-bmi/robobrowser';
+import { bringUp } from '@ipai-bmi/robobrowser/feetech';
 
 const bridge = makeBridge(); bridge.setTarget('feetech'); await bridge.connect();
 
@@ -62,7 +62,7 @@ are verified byte-for-byte; a physical servo actually moving requires the arm in
 ## Export an open dataset
 
 ```js
-import { datasetZip } from '@physicalai-bmi/robobrowser/dataset';
+import { datasetZip } from '@ipai-bmi/robobrowser/dataset';
 
 // demo: [{ obs:number[], act:number[], ep?:number }, …]  (ep tags the episode)
 const zipBytes = datasetZip(demo, { fps: 60, robot: 'forge_arm', task: 'Stack the blocks',
